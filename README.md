@@ -31,6 +31,4 @@ I'm passionate about IT infrastructure, networking, and system administration. I
 
 *Learning by Doing. Building Skills Every Day.*
 
----
 
-*Learning by Doing. Building Skills Every Day.*
