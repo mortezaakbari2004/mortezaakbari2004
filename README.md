@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Morteza Akbari 👋
 
-<!--
-**mortezaakbari2004/mortezaakbari2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior IT Support | Network Technician
 
-Here are some ideas to get you started:
+I'm passionate about IT infrastructure, networking, and system administration. I enjoy building practical lab environments and solving technical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills & Interests
+- Windows Server 2022
+- Active Directory & Group Policy
+- DNS & DHCP
+- MikroTik RouterOS
+- Network Troubleshooting
+- Helpdesk & IT Support
+
+### 🚀 Currently Learning & Building
+- Windows Server Administration Labs
+- Active Directory Implementation
+- Network Configuration & Management
+- PowerShell Automation
+- Technical Documentation
+
+### 📂 Featured Projects
+- Windows Server Lab (Coming Soon)
+- MikroTik Network Lab (Coming Soon)
+
+### 📫 Connect With Me
+- Email: mortezaakbaeipersonal@gmail.com
+- GitHub: [@mortezaakbari2004](https://github.com/mortezaakbari2004)
+
+---
+
+*Learning by Doing. Building Skills Every Day.*
+
+---
+
+*Learning by Doing. Building Skills Every Day.*
