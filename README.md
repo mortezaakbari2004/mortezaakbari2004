@@ -5,7 +5,7 @@
 I'm passionate about IT infrastructure, networking, and system administration. I enjoy building practical lab environments and solving technical problems.
 
 ### 🛠️ Technical Skills & Interests
-- Windows Server 2022
+- Windows Server 2025
 - Active Directory & Group Policy
 - DNS & DHCP
 - MikroTik RouterOS
